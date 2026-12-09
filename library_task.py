@@ -3,6 +3,7 @@ def book_list_view(books):
     if not isinstance(books, dict):
         print("Ошибка: данные должны быть словарём.")
         return
+        
     if not books:
         print("В библиотеке нет книг.")
         return
